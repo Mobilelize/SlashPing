@@ -1,0 +1,12 @@
+name: SlashPing
+version: '1.0.0'
+main: net.mobilelize.slashPing.SlashPing
+api-version: '1.21'
+authors: [ Mobilelize ]
+description: Plugin by mobilelize
+depend: ["PlaceholderAPI"]
+
+commands:
+  ping:
+    description: Custom ping command.
+    usage: /<command>

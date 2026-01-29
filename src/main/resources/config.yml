@@ -1,0 +1,15 @@
+vanish:
+  see-permission: "slashping.vanish.see"
+  placeholder: "%someplugin_vanish%"
+  value: "true"
+
+#placeholder support for ping text only
+your-ping-text: "&#F4B000Your ping is currently %ping%&#F4B000 ms."
+ping-text: "%player_name%&#F4B000's ping is currently %ping%&#F4B000 ms."
+not-found: "&cNo player matching &e%name%&c is connected to this server."
+#Enter a color code or a hex color
+default-color: "&a"
+ping:
+  30: "&a"
+  70: "&e"
+  120: "&c"
